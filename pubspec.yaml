@@ -1,0 +1,64 @@
+name: synapse
+description: "AI Control Hub - A comprehensive AI control panel app"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  flutter_svg: 
+  google_fonts: 
+  shimmer: 
+
+  # State Management
+  provider: 
+
+  # Firebase
+  firebase_core: 
+  firebase_auth: 
+  cloud_firestore: 
+  google_sign_in: 
+
+  # Storage & Security
+  flutter_secure_storage: 
+  shared_preferences: 
+
+  # Networking
+  http: 
+
+  # Utilities
+  uuid: 
+  intl: 
+  share_plus:
+  path_provider: 
+  url_launcher:
+  pinput: ^6.0.2
+  mailer: ^6.6.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+  # assets:
+    # - .env
+    # - assets/images/
+    # - assets/animations/
+    # - assets/icons/
+  # fonts:
+  #   - family: Poppins
+  #     fonts:
+  #       - asset: assets/fonts/Poppins-Regular.ttf
+  #       - asset: assets/fonts/Poppins-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Poppins-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Poppins-Bold.ttf
+  #         weight: 700

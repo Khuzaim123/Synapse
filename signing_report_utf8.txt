@@ -1,0 +1,148 @@
+﻿> Task :gradle:checkKotlinGradlePluginConfigurationErrors
+> Task :gradle:compileKotlin UP-TO-DATE
+> Task :gradle:compileJava NO-SOURCE
+> Task :gradle:compileGroovy UP-TO-DATE
+> Task :gradle:pluginDescriptors UP-TO-DATE
+> Task :gradle:processResources UP-TO-DATE
+> Task :gradle:classes UP-TO-DATE
+> Task :gradle:jar UP-TO-DATE
+
+> Task :app:signingReport
+Variant: debug
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+Variant: release
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+Variant: profile
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :cloud_firestore:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :firebase_auth:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :firebase_core:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :flutter_secure_storage:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :google_sign_in_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :path_provider_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :share_plus:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :shared_preferences_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+> Task :url_launcher_android:signingReport
+Variant: debugAndroidTest
+Config: debug
+Store: C:\Users\Khuzaim\.android\debug.keystore
+Alias: AndroidDebugKey
+MD5: 43:19:5C:54:28:9E:FB:46:D8:33:84:77:E7:ED:1F:8A
+SHA1: 78:9D:FE:B6:6D:3C:18:D0:96:1C:BF:19:E3:94:1C:EF:23:9A:A5:1D
+SHA-256: FC:FC:41:C2:02:02:40:72:7E:43:7F:24:A0:F2:35:4D:8A:15:CA:E2:E3:86:15:5C:52:91:09:C1:2E:D3:7E:C7
+Valid until: Monday, February 22, 2055
+----------
+
+BUILD SUCCESSFUL in 3s
+16 actionable tasks: 11 executed, 5 up-to-date

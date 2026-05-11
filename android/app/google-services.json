@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "671033081119",
+    "project_id": "synapse-b4dc0",
+    "storage_bucket": "synapse-b4dc0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:671033081119:android:3c5b84554b804ed9bd042a",
+        "android_client_info": {
+          "package_name": "com.example.synapse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLm8aZvxWIeUJTFdHuYdyLCL6UNRe6NuA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
